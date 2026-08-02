@@ -78,55 +78,55 @@ The network was designed and configured using Cisco Packet Tracer. It includes d
 
 ### 1. Network Topology
 
-![Network Topology](./screenshots/01-topology.png)
+![Network Topology](./Screenshots/01-topology.png)
 
 ### 2. Basic Device Security
 
-![Basic Security](./screenshots/02-basic-security.png)
+![Basic Security](./Screenshots/02-basic-security.png)
 
 ### 3. VLAN Configuration
 
-![VLAN Configuration](./screenshots/03-vlan-config.png)
+![VLAN Configuration](./Screenshots/03-vlan-config.png)
 
 ### 4. Trunk Configuration
 
-![Trunk Configuration](./screenshots/04-trunk-config.png)
+![Trunk Configuration](./Screenshots/04-trunk-config.png)
 
-### 5. Router Interfaces
+### 5. Router Subinterfaces
 
-![Router Interfaces](./screenshots/05-router-interfaces.png)
+![Router Subinterfaces](./Screenshots/05-router-subinterfaces.png)
 
 ### 6. OSPF Neighbors
 
-![OSPF Neighbors](./screenshots/06-ospf-neighbors.png)
+![OSPF Neighbors](./Screenshots/06-ospf-neighbors.png)
 
 ### 7. NAT Translations
 
-![NAT Translations](./screenshots/07-nat-translations.png)
+![NAT Translations](./Screenshots/07-nat-translations.png)
 
 ### 8. Guest ACL Test
 
-![ACL Test](./screenshots/08-acl-test.png)
+![ACL Test](./Screenshots/08-acl-test.png)
 
 ### 9. DHCP Configuration
 
-![DHCP Configuration](./screenshots/09-dhcp-config.png)
+![DHCP Configuration](./Screenshots/09-dhcp-config.png)
 
 ### 10. SSH Login
 
-![SSH Login](./screenshots/10-ssh-login.png)
+![SSH Login](./Screenshots/10-ssh-login.png)
 
 ### 11. Port Security
 
-![Port Security](./screenshots/11-port-security.png)
+![Port Security](./Screenshots/11-port-security.png)
 
 ### 12. End-to-End Ping Tests
 
-![Ping Tests](./screenshots/12-ping-tests.png)
+![Ping Tests](./Screenshots/12-ping-tests.png)
 
 ### 13. Final Verification
 
-![Final Verification](./screenshots/13-final-verification.png)
+![Final Verification](./Screenshots/13-final-verification.png)
 
 ## Verification Results
 
